@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SECURA - Smart Safety Navigation</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+<body>
+
+<header>
+    <h1 class="logo">SECURA</h1>
+    <p>Smart Safety Route Intelligence - Idukki District</p>
+</header>
+
+<div class="search-box">
+    <input type="text" id="locationInput" placeholder="Enter Location in Idukki (e.g. Munnar)">
+    <button onclick="searchLocation()">Search</button>
+</div>
+
+<div class="controls">
+    <button onclick="showSafestRoutes()">Show Safest Routes</button>
+    <button onclick="showUnsafeRoutes()">Show Unsafest Routes</button>
+</div>
+
+<div id="map"></div>
+
+<div class="dashboard">
+    <h2>Urban Planning Dashboard</h2>
+    <p>Total Crime Zones Analysed: 12</p>
+    <p>Total CCTV Cameras Considered: 450</p>
+    <p>Total Street Lights Considered: 980</p>
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
